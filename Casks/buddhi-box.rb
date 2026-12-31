@@ -1,6 +1,6 @@
 cask "buddhi-box" do
-  version "0.4.0"
-  sha256 "115d1b7f22caff514846f0684ef37ce561ebbc06c5afb2df92d176ecd4c1b71c"
+  version "0.4.1"
+  sha256 "679a29083a8bcbf5cd6a91952f49b28058536016a8fa463f80f2e4e65eac796e"
 
   url "https://models.buddhibox.app/app-downloads/v#{version}/Buddhi.Box-#{version}-macos-public.dmg"
   name "Buddhi Box"
